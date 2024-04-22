@@ -1,6 +1,6 @@
 # QQ 版本列表 Lite for WeChat MiniProgram
 
-![QQ 版本列表 Lite Banner](/QQVerLiteBanner.png)
+![QQ 版本列表 Lite Banner](https://raw.githubusercontent.com/ArcticFoxPro/QQVersionListTool-WeChatMiniProgram/main/QQVerLiteBanner.png)
 
 ## 注意事项：使用前须知
 
